@@ -1,0 +1,45 @@
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+
+# Unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+unity/[Mm]emoryCaptures/
+unity/[Rr]ecordings/
+unity/Assets/Plugins/Editor/JetBrains*
+unity/Assets/TextMesh Pro/
+unity/Assets/TextMesh Pro.meta
+unity/*.csproj
+unity/*.sln
+unity/*.slnx
+unity/*.unityproj
+unity/*.pidb
+unity/*.booproj
+unity/*.svd
+unity/*.pdb
+unity/*.mdb
+unity/*.opendb
+unity/*.VC.db
+unity/*.apk
+unity/*.aab
+unity/*.unitypackage
+unity/sysinfo.txt
+unity/crashlytics-build.properties
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
